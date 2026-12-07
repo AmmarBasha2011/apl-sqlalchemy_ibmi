@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_ibmi",
+  "package": "sqlalchemy-ibmi",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_ibmi — مكتبة sqlalchemy_ibmi للغة APL للغة APL",
+  "description": "مكتبة sqlalchemy_ibmi للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_ibmi.",
+  "entry": "sqlalchemy_ibmi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlalchemy-ibmi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_ibmi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_ibmi"
+}
